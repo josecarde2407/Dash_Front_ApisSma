@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalle API</title>
+
+  <!-- Estilos globales -->
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Font Awesome (íconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- DataTables CSS -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+  <!-- jQuery y DataTables JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+</head>
+<body>
+  <!-- Botón hamburguesa (fuera del sidebar) -->
+  <div id="toggle-btn" class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="container">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <!-- Navegación -->
+      <nav class="sidebar-nav">
+        <ul id="sidebar-links">
+          <!-- Aquí se inyectan dinámicamente las APIs -->
+          <li data-label="Dashboard">
+            <a href="index.html">
+              <span class="icon"><i class="fas fa-home"></i></span>
+              <span class="text">Dashboard</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Footer del sidebar -->
+      <div class="sidebar-footer">
+        <i class="theme-toggle">🌙</i>
+        <i class="fas fa-user-astronaut"></i>
+        <span>Creado por JoseDev</span>
+      </div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main id="content" class="content">
+      <header>
+        <h1 id="api-title">Detalle API</h1>
+        <p>Visualiza y exporta los datos de esta API</p>
+      </header>
+
+      <div class="actions">
+        <button id="btn-export-excel">📥 Exportar Excel</button>
+        <button id="btn-export-json">📥 Exportar JSON</button>
+      </div>
+
+      <!-- Tabla de datos -->
+      <div class="table-wrapper">
+  <table id="api-table" class="display" style="width:100%">
+    <thead></thead>
+    <tbody></tbody>
+  </table>
+</div>
+    </main>
+  </div>
+  <script type="module" src="js/apiTable.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

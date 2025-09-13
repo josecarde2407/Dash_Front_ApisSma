@@ -1,0 +1,143 @@
+/* === LAYOUT ESPECÍFICO DE API === */
+.content header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.content header p {
+  margin: 0.2rem 0 1rem;
+  color: var(--text-light, #555);
+}
+
+/* === BOTONES DE ACCIONES === */
+.actions {
+  margin: 1rem 0;
+}
+
+.actions button {
+  margin-right: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary, #007bff);
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.actions button:hover {
+  background: #0056b3;
+}
+
+/* === TABLA === */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+#api-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+#api-table th,
+#api-table td {
+  border: 1px solid #ddd;
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+}
+
+#api-table th {
+  background: var(--bg-light, #f4f4f4);
+  font-weight: 600;
+}
+
+/* === DARK MODE (tabla y botones) === */
+body.dark #api-table th {
+  background: var(--bg-dark, #1e1e2f);
+  color: #eee;
+}
+
+body.dark #api-table td {
+  background: #2b2b3d;
+  color: #ddd;
+}
+
+body.dark .actions button {
+  background: #0056b3;
+}
+
+body.dark .actions button:hover {
+  background: #007bff;
+}
+
+/* === Sidebar nav items === */
+.sidebar-nav li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  color: inherit;
+  position: relative;
+}
+
+.sidebar-nav a {
+  color: var(--text-light, #333);
+  text-decoration: none;
+  flex-grow: 1;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+/* === Sidebar colapsado === */
+.sidebar.collapsed .sidebar-nav a {
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.sidebar.collapsed .sidebar-nav a span {
+  display: none; /* Oculta el texto */
+}
+
+.sidebar.collapsed .sidebar-nav a .icon,
+.sidebar.collapsed .sidebar-nav a i {
+  font-size: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 50%;
+  transition: background 0.3s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar.collapsed .sidebar-nav a .icon:hover,
+.sidebar.collapsed .sidebar-nav a i:hover {
+  background: var(--primary, #007bff);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Footer cuando sidebar está colapsado */
+.sidebar.collapsed .sidebar-footer span {
+  display: none;
+}
+
+.sidebar.collapsed .sidebar-footer {
+  text-align: center;
+}
+
+.sidebar.collapsed .sidebar-footer i {
+  font-size: 22px;
+  display: block;
+  margin: 0 auto;
+}

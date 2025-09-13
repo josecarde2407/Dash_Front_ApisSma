@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OtSync - Sincronización de Órdenes</title>
+  <link rel="stylesheet" href="css/otsync.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Sync Ordenes de Salida</h1>
+    <div class="form-group">
+      <input type="text" id="orderInput" placeholder="Ingrese número de orden" autofocus>
+      <button id="syncBtn">Sincronizar</button>
+    </div>
+  </div>
+
+  <!-- Popup -->
+  <div id="popup" class="popup-overlay">
+    <div class="popup-content" id="popupContent"></div>
+  </div>
+
+  <script src="js/otsync.js"></script>
+</body>
+</html>

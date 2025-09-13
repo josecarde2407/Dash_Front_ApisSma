@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard APIs</title>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+
+  <!-- Font Awesome (íconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Botón hamburguesa (fuera del sidebar para que siempre esté visible) -->
+  <div id="toggle-btn" class="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="container">
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <!-- Navegación -->
+      <nav class="sidebar-nav">
+        <ul id="sidebar-links"></ul>
+        <li>
+        <a href="OtSync.html">
+          <i class="fas fa-sync-alt"></i> <!-- Icono opcional -->
+          OtSync
+        </a>
+      </li>
+      </nav>
+
+      <!-- Footer del sidebar -->
+      <div class="sidebar-footer">
+        <i class="theme-toggle">🌙</i>
+        <i class="fas fa-user-astronaut"></i>
+        <span>Creado por JoseDev</span>
+      </div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main id="content" class="content">
+      <header>
+        <h1>Dashboard API's</h1>
+        <p>Resumen de tus APIs</p>
+      </header>
+
+      <button id="btn-refresh">🔄 Actualizar</button>
+      <p id="msg"></p>
+
+      <!-- Cards -->
+      <div id="cards-container" class="cards"></div>
+    </main>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/main.js" defer></script>
+  <script type="module" src="js/sidebar.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
